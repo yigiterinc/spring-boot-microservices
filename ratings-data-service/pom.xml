@@ -50,6 +50,13 @@
 
 
         <dependency>
+            <groupId>org.flywaydb</groupId>
+            <artifactId>flyway-core</artifactId>
+        </dependency>
+
+
+
+        <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-data-jpa</artifactId>
         </dependency>
@@ -80,6 +87,19 @@
                 <groupId>org.springframework.boot</groupId>
                 <artifactId>spring-boot-maven-plugin</artifactId>
             </plugin>
+
+            <plugin>
+                <groupId>org.flywaydb</groupId>
+                <artifactId>flyway-maven-plugin</artifactId>
+<!--                <version>10.0.0</version>-->
+                <configuration>
+                    <url>jdbc:mysql://localhost:3306/ratings_db</url>
+                    <user>root</user>
+                    <!--change this to your mysql password ya atooof-->
+                    <password>Root@1234</password>
+                </configuration>
+            </plugin>
+
         </plugins>
     </build>
 
