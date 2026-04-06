@@ -1,6 +1,0 @@
-- Clone repo
-- Copy .env.example → .env, set their own password
-- Copy application-local.properties.example → application-local.properties, put same password
-- docker compose up -d
-- Set SPRING_PROFILES_ACTIVE=local in their Run Configuration
-- Run the service
