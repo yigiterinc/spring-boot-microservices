@@ -7,6 +7,8 @@
 *~
 .#*
 .*.md.html
+.env
+**/application-local.properties
 .DS_Store
 .attach_pid*
 .classpath
